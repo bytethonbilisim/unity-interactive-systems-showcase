@@ -1,17 +1,18 @@
 # Unity Interactive Systems Showcase
 
-This repository presents selected Unity-based projects developed as part of internal R&D, simulation studies, and mobile prototype development.
+This repository presents selected Unity-based projects developed by ByteThon as part of internal R&D, simulation studies, and real-time interactive system development.
 
-The showcased projects demonstrate capabilities in:
+The showcased work demonstrates expertise in:
 
-- Real-time vehicle simulation
-- Physics-based interaction systems
-- Scenario-driven architecture
-- Hypercasual mechanics development
-- Modular Unity project structuring
+- Real-time vehicle simulation systems  
+- Physics-based interaction modeling  
+- Scenario-driven mission architecture  
+- Gesture-based and puzzle interaction systems  
+- Ranking and engagement system design  
+- Modular and scalable Unity project structuring  
 
 Source code is not publicly available.  
-Technical details and implementation discussions can be shared upon request.
+Technical architecture and implementation details can be shared upon request.
 
 ## 🚗 Real-Time Driving Simulation System
 
